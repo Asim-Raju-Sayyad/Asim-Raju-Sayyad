@@ -1,10 +1,43 @@
-- 👋 Hi, I’m @Asim-Raju-Sayyad
-- 👀 I’m interested in coding
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Hi, I'm Asim Sayyad 👋
 
-<!---
-Asim-Raju-Sayyad/Asim-Raju-Sayyad is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Java Backend Developer | Information Technology Engineer
+
+I'm an Information Technology engineering graduate interested in building scalable backend applications and solving real-world problems through software development.
+
+I work primarily with Java, Spring Boot, SQL, and REST APIs, and have experience developing web applications using modern technologies.
+
+### 🛠️ Technical Skills
+
+- **Languages:** Java, JavaScript, SQL, Python
+- **Backend:** Spring Boot, Spring MVC, Hibernate, REST APIs
+- **Microservices:** Spring Cloud, Netflix Eureka, Apache Kafka
+- **Databases:** MySQL, PostgreSQL
+- **Frontend:** HTML, CSS, JavaScript, React.js
+- **Tools:** Git, GitHub, Docker, IntelliJ IDEA, Postman
+
+### 🚀 Featured Projects
+
+**1. Banking Microservices System**
+- Microservices-based banking application using Spring Boot.
+- Implements authentication, account management, and transactions.
+- Uses Eureka for service discovery, Kafka for event-driven communication, and MySQL for persistence.
+- Includes a notification service with email integration.
+
+**2. HelpDesk Application**
+- Full-stack helpdesk application using the MERN stack.
+- Designed for managing support tickets and user workflows.
+
+**3. VidyaVahini**
+- Adaptive education platform with AI-assisted learning features.
+- Built using React.js and Supabase.
+
+### 🎓 Education
+
+B.E. in Information Technology  
+VPKBIET, Baramati, Pune
+
+### 📫 Connect With Me
+
+- LinkedIn: [Add your LinkedIn URL]
+- Email: [Add your professional email]
+- GitHub: [Asim-Raju-Sayyad](https://github.com/Asim-Raju-Sayyad)
