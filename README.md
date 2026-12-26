@@ -38,6 +38,6 @@ VPKBIET, Baramati, Pune
 
 ### 📫 Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your professional email]
+- LinkedIn: https://www.linkedin.com/in/asim-sayyad-63200127b/
+- Email: asimsayyad2564@gmail.com
 - GitHub: [Asim-Raju-Sayyad](https://github.com/Asim-Raju-Sayyad)
